@@ -1,0 +1,6 @@
+CS001|Alice Johnson|alice@college.edu|STUDENT|CSE|2021-2025|CSE-A|16|true|2025-09-25T11:11:48.543227
+EC001|Bob Smith|bob@college.edu|STUDENT|ECE|2021-2025|ECE-A|13|true|2025-09-25T11:11:48.543227
+EI001|Carol Davis|carol@college.edu|STUDENT|EI|2021-2025|EI-A|8|true|2025-09-25T11:11:48.543227
+PH001|David Wilson|david@college.edu|STUDENT|OTHER|2022-2026|PHY-B|5|true|2025-09-25T11:11:48.543227
+T001|Dr. Sarah Brown|sarah@college.edu|TEACHER|CSE|Faculty|CSE-Faculty|0|false|2025-09-25T11:11:48.543227
+H001|Prof. Michael Lee|michael@college.edu|HOD|ECE|Faculty|ECE-Faculty|0|false|2025-09-25T11:11:48.543227

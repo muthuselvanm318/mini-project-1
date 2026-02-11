@@ -1,0 +1,2 @@
+DEPT|CSE|q2|Can someone help me with Java inheritance concepts? I'm confused about method overriding.|EC001|CSE|1758778908543|java,oop,inheritance|false|ANS:a2:Method overriding allows a subclass to provide a specific implementation of a method. Use @Override annotation and ensure same method signature.:CS001:1758778908543
+DEPT|EI|q3|What's the best way to implement PID control for a motor control system?|CS001|EI|1758778908543|control,pid,motors|false

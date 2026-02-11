@@ -1,0 +1,44 @@
+═══════════════════════════════════════════════════════════════
+  PROFILE "MY QUESTIONS" SECTION - VISIBILITY BY ROLE
+═══════════════════════════════════════════════════════════════
+
+┌─────────────────────────────────────────────────────────────┐
+│ ROLE: ADMIN                                                 │
+├─────────────────────────────────────────────────────────────┤
+│ ✓ User Details (Name, Roll Number, Dept, Year, etc.)       │
+│ ✗ My Questions Section - HIDDEN                            │
+└─────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────┐
+│ ROLE: TEACHER                                               │
+├─────────────────────────────────────────────────────────────┤
+│ ✓ User Details (Name, Roll Number, Dept, Year, etc.)       │
+│ ✗ My Questions Section - HIDDEN                            │
+└─────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────┐
+│ ROLE: STUDENT                                               │
+├─────────────────────────────────────────────────────────────┤
+│ ✓ User Details (Name, Roll Number, Dept, Year, etc.)       │
+│ ✓ My Questions Section - VISIBLE ✓                         │
+│   - Shows all questions asked by the student               │
+│   - Displays answer count for each question                │
+│ ✓ Certificate eligibility/progress information             │
+└─────────────────────────────────────────────────────────────┘
+
+═══════════════════════════════════════════════════════════════
+  IMPLEMENTATION DETAILS
+═══════════════════════════════════════════════════════════════
+
+File Modified: CommunityAppGUI.java
+Method: createMyProfilePanel()
+Line: 1258
+
+Condition Changed:
+  FROM: if (currentUser.role != UserRole.ADMIN)
+  TO:   if (currentUser.role == UserRole.STUDENT)
+
+Effect: Only STUDENT users see "My Questions" section
+        ADMIN and TEACHER profiles show only basic info
+
+═══════════════════════════════════════════════════════════════
